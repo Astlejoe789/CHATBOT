@@ -1,0 +1,84 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "yo"],
+      "responses": ["Hello! 👋", "Hey there!", "Hi! How can I help you today?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "catch you later"],
+      "responses": ["Goodbye! 👋", "See you later!", "Take care!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "thx"],
+      "responses": ["You're welcome!", "Anytime!", "Happy to help!"]
+    },
+    {
+      "tag": "about",
+      "patterns": ["who are you", "what are you", "introduce yourself"],
+      "responses": ["I'm a simple rule-based chatbot built with Streamlit. You can customize me!"]
+    },
+    {
+      "tag": "creator",
+      "patterns": ["who created you", "who is your developer", "made by"],
+      "responses": ["I was created by you using Python and Streamlit 🚀"]
+    },
+    {
+      "tag": "doubt_greeting",
+      "patterns": [
+        "I have a doubt",
+        "help me with a doubt",
+        "I want to ask a question",
+        "can I ask a doubt",
+        "doubt"
+      ],
+      "responses": [
+        "Sure! 😊 Tell me your doubt.",
+        "Of course! Ask me your question.",
+        "Yes, go ahead!"
+      ]
+    },
+    {
+      "tag": "study_doubt",
+      "patterns": [
+        "explain machine learning",
+        "what is ai",
+        "difference between ai and ml",
+        "what is python",
+        "explain data science",
+        "what is neural network"
+      ],
+      "responses": [
+        "AI makes machines think, ML makes them learn from data.",
+        "Python is a powerful language used for AI, ML & automation.",
+        "Machine Learning helps systems learn from past data.",
+        "A neural network is inspired by the human brain to learn patterns."
+      ]
+    },
+    {
+      "tag": "study_support",
+      "patterns": [
+        "how to study",
+        "how to learn fast",
+        "tips to study",
+        "best way to understand topics",
+        "how to clear my doubt"
+      ],
+      "responses": [
+        "Study tips:\n📌 Understand concepts\n📌 Practice questions\n📌 Take breaks",
+        "Best way to learn:\n✅ Learn\n✅ Practice\n✅ Revise\n✅ Teach others"
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [""],
+      "responses": [
+        "Sorry, I didn’t get that. Could you rephrase?",
+        "Hmm, I’m not sure. Try asking differently.",
+        "I'm still learning. Ask me something simpler."
+      ]
+    }
+  ]
+}
